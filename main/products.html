@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preload" as="image" href="assets/cobble_product.jpg">
+    <title>Master Catalog | Atcon Pavers & Concrete Products</title>
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1590053132607-98de361c0c70?q=80&w=2000">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo"><img src="assets/logo.png?v=1.2" alt="ATCON Logo" width="48" height="48"><div class="logo-text">atcon <span>Pavers & Concrete Products</span></div></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html" style="color: var(--accent);">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="contact.html" class="cta-btn-small">Get Quote</a>
+    </header>
+
+    <section class="page-hero">
+        <div class="page-hero-bg" id="heroBg" style="background-image: url('assets/cobble_product.jpg');"></div>
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content reveal-on-scroll">
+            <h1>Master Product Catalog</h1>
+            <p style="color: var(--text-muted); font-size: 1.25rem;">Browse our four primary manufacturing divisions and
+                find the precise materials required for your project.</p>
+        </div>
+    </section>
+
+    <!-- Master Catalog Grid -->
+    <section>
+        <!-- Filter Section -->
+        <div class="filter-container reveal-on-scroll" style="text-align: center; margin-bottom: 4rem;">
+            <button class="filter-btn active" data-filter="all">All Divisions</button>
+            <button class="filter-btn" data-filter="paver">Pavers & Cobbles</button>
+            <button class="filter-btn" data-filter="structural">Structural Blocks</button>
+            <button class="filter-btn" data-filter="landscape">Landscaping & Edging</button>
+        </div>
+
+        <div class="grid-2" id="productGrid">
+
+            <!-- Pavers -->
+            <div class="product-card reveal-on-scroll" data-category="paver">
+                <a href="pavers.html">
+                    <div class="product-img"><img loading="lazy" class="smooth-load" src="assets/pavers_product.jpg" alt="Pavers"></div>
+                    <div class="product-content">
+                        <h3>Interlocking Pavers</h3>
+                        <p>High-friction, ultra-durable interlocking blocks perfect for roadways, heavy industrial
+                            zones, and luxury residential approaches.</p>
+                        <span class="explore-link">Explore Dimensions & Specs <i data-lucide="chevron-right"></i></span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Cobble -->
+            <div class="product-card reveal-on-scroll delay-1" data-category="paver">
+                <a href="cobble.html">
+                    <div class="product-img"><img loading="lazy" class="smooth-load" src="assets/cobble_product.jpg" alt="Cobble"></div>
+                    <div class="product-content">
+                        <h3>Classic Cobblestone Series</h3>
+                        <p>Artisanal rough-hewn finish blocks that evoke vintage European roads, designed with modern
+                            structural resilience.</p>
+                        <span class="explore-link">Explore Dimensions & Specs <i data-lucide="chevron-right"></i></span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Stonecrete -->
+            <div class="product-card reveal-on-scroll" data-category="landscape">
+                <a href="stonecrete.html">
+                    <div class="product-img"><img loading="lazy" class="smooth-load" src="assets/stonecrete_product.jpg" alt="Stonecrete"></div>
+                    <div class="product-content">
+                        <h3>Stonecrete Finishes</h3>
+                        <p>An exposed-aggregate aesthetic that offers superior slip resistance and a visually textured
+                            appeal for pools and plazas.</p>
+                        <span class="explore-link">Explore Dimensions & Specs <i data-lucide="chevron-right"></i></span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Blocks -->
+            <div class="product-card reveal-on-scroll delay-1" data-category="structural">
+                <a href="blocks.html">
+                    <div class="product-img"><img loading="lazy" class="smooth-load" src="assets/blocks_product.jpg" alt="Blocks"></div>
+                    <div class="product-content">
+                        <h3>Hollow & Solid Structural Blocks</h3>
+                        <p>Large-scale building aggregates formulated for intense vertical load bearing, firewall
+                            integrity, and rapid masonry.</p>
+                        <span class="explore-link">Explore Dimensions & Specs <i data-lucide="chevron-right"></i></span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Retaining Walls -->
+            <div class="product-card reveal-on-scroll" data-category="structural landscape">
+                <a href="retaining.html">
+                    <div class="product-img"><img loading="lazy" class="smooth-load" src="assets/retaining_product.jpg" alt="Retaining Walls"></div>
+                    <div class="product-content">
+                        <h3>Retaining Wall Systems</h3>
+                        <p>Mortarless segmental blocks engineered for critical landscaping and severe architectural earth-shoring operations.</p>
+                        <span class="explore-link">Explore Dimensions & Specs <i data-lucide="chevron-right"></i></span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Kerbs -->
+            <div class="product-card reveal-on-scroll delay-1" data-category="landscape">
+                <a href="kerbs.html">
+                    <div class="product-img"><img loading="lazy" class="smooth-load" src="assets/kerb_product.jpg" alt="Kerb Stones"></div>
+                    <div class="product-content">
+                        <h3>Kerb Stones & Edging</h3>
+                        <p>Heavy duty dense concrete kerbs providing rigid lateral support for highways and spatial border demarcation.</p>
+                        <span class="explore-link">Explore Dimensions & Specs <i data-lucide="chevron-right"></i></span>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Atcon Pavers & Concrete Products</h4>
+                <p style="color:var(--text-muted); font-size:0.95rem; line-height: 1.8;">Leading the industry in premium
+                    pavers, structural blocks, and concrete aggregates since 2001. Built to last.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Divisions</h4>
+                <ul>
+                    <li><a href="pavers.html">Interlocking Pavers</a></li>
+                    <li><a href="cobble.html">Classic Cobblestone</a></li>
+                    <li><a href="stonecrete.html">Stonecrete Series</a></li>
+                    <li><a href="blocks.html">Hollow & Solid Blocks</a></li>
+                    <li><a href="retaining.html">Retaining Walls</a></li>
+                    <li><a href="kerbs.html">Kerb Stones</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">Our Story & Process</a></li>
+                    <li><a href="products.html">Master Catalog</a></li>
+                    <li><a href="#">Compliance & Certs</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li style="display:flex; align-items:center; gap:10px; margin-bottom:12px;"><i data-lucide="mail" style="width:16px; color:var(--accent);"></i><a href="mailto:contact@atcon.com">Atconpaver@gmail.com</a></li>
+                    <li style="display:flex; align-items:center; gap:10px; margin-bottom:12px;"><i data-lucide="phone" style="width:16px; color:var(--accent);"></i><a href="tel:+18005552826">+92 300 844 2877</a></li>
+                    <li style="display:flex; align-items:flex-start; gap:10px; color:var(--text-muted);"><i data-lucide="map-pin" style="width:16px; margin-top:4px; color:var(--accent);"></i><span>Plot No. 5, Central Commercial Area Khayaban-e-Amin, Lahore</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Atcon Pavers & Concrete Products. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
+
+
+
+
+
+

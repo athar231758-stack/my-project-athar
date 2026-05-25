@@ -78,6 +78,25 @@ const initFilters = () => {
     });
 };
 
+const initCustomCursor = () => {
+    const cursor = document.createElement('div');
+    cursor.className = 'custom-cursor';
+    cursor.style.zIndex = '10001';
+    cursor.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>';
+    document.body.appendChild(cursor);
+
+    document.addEventListener('mousemove', (e) => {
+        cursor.style.left = e.clientX + 'px';
+        cursor.style.top = e.clientY + 'px';
+    });
+
+    const clickables = document.querySelectorAll('a, button, input, textarea, img, h1, h2, h3, p');
+    clickables.forEach(el => {
+        el.addEventListener('mouseenter', () => cursor.classList.add('hovering'));
+        el.addEventListener('mouseleave', () => cursor.classList.remove('hovering'));
+    });
+};
+
 const initImageSmoothing = () => {
     // Elegant JS Image Loader
     const images = document.querySelectorAll('img.smooth-load');
@@ -165,27 +184,13 @@ const initVanillaFeatures = () => {
                 pageTransition.style.display = 'flex';
                 void pageTransition.offsetWidth; // Force Reflow
                 pageTransition.classList.add('active');
+                // Only transition if not a modal trigger or specific action
+                if (this.classList.contains('cta-btn') || this.classList.contains('cta-btn-small')) {
+                    if (targetUrl === 'contact.html') return; 
+                }
                 setTimeout(() => { window.location.href = targetUrl; }, 700);
             }
         });
-    });
-
-    // --- Custom Cursor ---
-    const cursor = document.createElement('div');
-    cursor.className = 'custom-cursor';
-    cursor.style.zIndex = '10001';
-    cursor.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>';
-    document.body.appendChild(cursor);
-
-    document.addEventListener('mousemove', (e) => {
-        cursor.style.left = e.clientX + 'px';
-        cursor.style.top = e.clientY + 'px';
-    });
-
-    const clickables = document.querySelectorAll('a, button, input, textarea, img, h1, h2, h3, p');
-    clickables.forEach(el => {
-        el.addEventListener('mouseenter', () => cursor.classList.add('hovering'));
-        el.addEventListener('mouseleave', () => cursor.classList.remove('hovering'));
     });
 
     // --- Magnetic Buttons & Tilt Effect ---
@@ -450,7 +455,7 @@ const initLenisAndGSAP = () => {
     });
 };
 
-const initCanvasParticles = () => {
+const initBackgroundParticles = () => {
     const canvas = document.createElement('canvas');
     canvas.id = "globalBackgroundCanvas";
     canvas.style.position = 'fixed';

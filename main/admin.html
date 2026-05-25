@@ -11,7 +11,7 @@
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@300;400;500;600&display=swap"
         rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="style.css">
-    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <style>
@@ -395,7 +395,8 @@
                 <li><a href="#"><i data-lucide="users"></i> Customers</a></li>
                 <li><a href="#"><i data-lucide="bar-chart-2"></i> Analytics</a></li>
                 <li style="margin-top: 2rem;"><a href="#"><i data-lucide="settings"></i> Settings</a></li>
-                <li><a href="index.html"><i data-lucide="log-out"></i> Return to Site</a></li>
+                <li><a href="index.html"><i data-lucide="external-link"></i> Return to Site</a></li>
+                <li><a href="#" id="admin-logout-btn"><i data-lucide="log-out"></i> Sign Out</a></li>
             </ul>
         </div>
     </aside>
@@ -680,9 +681,6 @@
         </div>
     </main>
 
-    <script>
-        lucide.createIcons();
-    </script>
     <script src="admin.js"></script>
 </body>
 

@@ -14,7 +14,7 @@ app.use(cors());
 app.use(express.json());
 
 // Serve static files from the frontend directory
-app.use(express.static(path.join(__dirname, 'masonry-website')));
+app.use(express.static(path.join(__dirname, 'main')));
 
 let db;
 
@@ -123,7 +123,7 @@ app.delete('/api/orders/:id', authenticateToken, async (req, res) => {
 
 // Catch-all to serve the frontend for any other route (SPA style if needed)
 app.get('*', (req, res) => {
-    res.sendFile(path.join(__dirname, 'masonry-website', 'index.html'));
+    res.sendFile(path.join(__dirname, 'main', 'index.html'));
 });
 
 // Initialize DB and start server
